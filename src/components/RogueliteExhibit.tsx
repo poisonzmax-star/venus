@@ -325,7 +325,7 @@ export const RogueliteExhibit: React.FC = () => {
           className="battle-stage"
           style={{
             backgroundImage:
-              "linear-gradient(180deg, rgba(232, 244, 248, 0.84) 0%, rgba(110, 193, 228, 0.45) 45%, rgba(232, 244, 248, 0.96) 86%), url('assets/game/screen-home.jpg')",
+              "linear-gradient(180deg, rgba(232, 244, 248, 0.84) 0%, rgba(110, 193, 228, 0.45) 45%, rgba(232, 244, 248, 0.96) 86%), url('assets/game/keyart-cover.jpg')",
           }}
         >
           <div className="battle-hud-top">
