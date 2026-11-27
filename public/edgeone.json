@@ -1,0 +1,47 @@
+{
+  "headers": [
+    {
+      "source": "/*",
+      "headers": {
+        "X-Frame-Options": "SAMEORIGIN",
+        "X-Content-Type-Options": "nosniff",
+        "Referrer-Policy": "strict-origin-when-cross-origin",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' 'wasm-unsafe-eval' blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob: https:; frame-src 'self' https:; connect-src 'self' https: blob:; object-src 'none'; base-uri 'self'; frame-ancestors 'self'"
+      }
+    },
+    {
+      "source": "/assets/*",
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
+      }
+    },
+    {
+      "source": "/**/*.unityweb",
+      "headers": {
+        "Content-Encoding": "gzip"
+      }
+    },
+    {
+      "source": "/**/*.wasm.unityweb",
+      "headers": {
+        "Content-Encoding": "gzip",
+        "Content-Type": "application/wasm"
+      }
+    },
+    {
+      "source": "/**/*.data.unityweb",
+      "headers": {
+        "Content-Encoding": "gzip",
+        "Content-Type": "application/octet-stream"
+      }
+    },
+    {
+      "source": "/**/*.framework.js.unityweb",
+      "headers": {
+        "Content-Encoding": "gzip",
+        "Content-Type": "application/javascript"
+      }
+    }
+  ]
+}
